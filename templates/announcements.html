@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            background-image: url('https://emc2.batstate-u.edu.ph/procurement/public/dashgum_template/img/bsu-entrance.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .content-box {
+            background-color: white;
+            width: 55%;
+            height: 100%;
+            margin: 0vh auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            overflow-y: auto;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h2 {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 3rem;
+            text-align: center;
+            color: #007bff;
+            margin-bottom: 30px;
+        }
+        .timeline { display: flex; flex-direction: column; gap: 20px; }
+        .timeline-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            background-color: #f8f9fa;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+        .timeline-card h5 {
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+            color: #333;
+        }
+        .timeline-card p { margin-bottom: 5px; font-size: 1rem; color: #555; }
+        .timeline-card .timestamp { font-size: 0.9em; color: gray; }
+        .text-center { margin-bottom: 20px; }
+        .btn-secondary { margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="content-box">
+        <h2 class="text-primary text-center">Announcements</h2>
+
+        <div class="timeline">
+            <div class="timeline-card">
+                <h5><strong>Bonifacio Day</strong></h5>
+                <p><strong>In our actions, courage lives on.</strong></p>
+                <p>As we unite this Bonifacio Day to honor the legacy of Andres Bonifacio, we remember his bravery and unwavering dedication to the fight for freedom. Each story of his valor serves as a guiding light, inspiring us to uphold the principles of patriotism and justice that he so fiercely defended.</p>
+                <p>In these moments of tribute and reflection, we find strength in knowing that courage transcends time. Let today be a celebration of resilience, honoring the enduring impact of Bonifacio's sacrifices on our journey as a nation. Together, we draw inspiration from his legacy, cherishing the ideals of freedom and equality that continue to guide us.</p>
+                <p><strong>#StriveForGreatness</strong></p>
+                <span class="timestamp">Posted on: November 30, 2024</span>
+            </div>
+
+            <div class="timeline-card">
+                <h5><strong>Sinagtala 2024</strong></h5>
+                <p><em>Batangas State University - The National Engineering University, Alangilan Campus proudly celebrates its 40th Founding Anniversary!</em></p>
+                <p>For four decades, BatStateU The NEU Alangilan has been a beacon of academic excellence, innovation, and transformative education, shaping leaders and changemakers who contribute to national development.</p>
+                <p>From groundbreaking achievements of our students and faculty to our pursuit of world-class quality education, we continue to set the standard for engineering, technology, and beyond. With passion and commitment, we are "Engineering the Future for National Development."</p>
+                <p>Here's to the past accomplishments, the present milestones, and the continuous improvement that will propel us into a brighter and more sustainable future!</p>
+                <p><strong>#40thAnniversary #StriveForGreatness</strong></p>
+                <span class="timestamp">Posted on: December 17, 2024</span>
+            </div>
+
+            <div class="timeline-card">
+                <h5><strong>Congratulations to the Newly Registered Chemical Engineers!</strong></h5>
+                <p>Batangas State University, The National Engineering University proudly celebrates another milestone with a <strong>65.22%</strong> in the November 2024 Chemical Engineering Licensure Examination (ChELE).</p>
+                <p>Indeed, perseverance pays off as Batangas State University, The National Engineering University Alangilan Campus proudly presents its <strong>45</strong> newly registered chemical engineers!</p>
+                <p>With dedication and passion as their guiding principles, our new chemical engineers embody the spirit of striving for greatness.</p>
+                <p><strong>#StriveForGreatness</strong></p>
+                <span class="timestamp">Posted on: November 26, 2024</span>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <a href="{{ url_for('home') }}" class="btn btn-secondary">Return to Home Page</a>
+        </div>
+    </div>
+</body>
+</html>

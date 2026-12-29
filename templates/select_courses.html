@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Selection</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body { background-color: #f8f9fa; }
+        .container { margin-top: 30px; }
+        h2 { text-align: center; }
+        .submit-button { margin-top: 20px; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2 class="text-primary">Course Selection</h2>
+        <p class="text-center">Please enter your details to select your courses:</p>
+
+        {% if error %}
+        <div class="alert alert-danger">{{ error }}</div>
+        {% endif %}
+
+        <form method="POST">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" class="form-control" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="age">Age:</label>
+                <input type="number" class="form-control" id="age" name="age" required>
+            </div>
+            <div class="form-group">
+                <label for="gender">Gender:</label>
+                <select class="form-control" id="gender" name="gender" required>
+                    <option value="">Select...</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="lrn">LRN:</label>
+                <input type="text" class="form-control" id="lrn" name="lrn" required>
+            </div>
+            <div class="form-group">
+                <label for="average_grade">Average Grade:</label>
+                <input type="number" class="form-control" id="average_grade" name="average_grade" step="0.01" required>
+            </div>
+            <div class="submit-button">
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </div>
+        </form>
+
+        <div class="text-center" style="margin-top: 20px;">
+            <a href="{{ url_for('home') }}" class="btn btn-secondary">Return to Home Page</a>
+        </div>
+    </div>
+</body>
+</html>

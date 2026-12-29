@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluation Result</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body { background-color: #f8f9fa; }
+        .container { margin-top: 30px; }
+        h2 { text-align: center; }
+        .result-item { display: flex; justify-content: space-between; align-items: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2 class="text-primary">Evaluation Results</h2>
+        <p class="text-center">Your selected courses:</p>
+        <div class="list-group">
+            {% for course in selected_courses %}
+            <div class="list-group-item result-item">
+                <label>{{ course }}</label>
+                <p>
+                    {% if qualification_status[course] %}
+                    <span class="text-success">Qualified</span>
+                    {% else %}
+                    <span class="text-danger">Not Qualified</span>
+                    {% endif %}
+                </p>
+            </div>
+            {% else %}
+            <div class="list-group-item text-center">
+                <p>You did not select any courses.</p>
+            </div>
+            {% endfor %}
+        </div>
+        <div class="text-center" style="margin-top: 20px;">
+            <a href="{{ url_for('select_courses') }}" class="btn btn-secondary">Back to Course Selection</a>
+        </div>
+    </div>
+</body>
+</html>

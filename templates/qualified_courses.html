@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qualified Courses</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body { background-color: #f8f9fa; }
+        .container { margin-top: 30px; }
+        h2 { text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2 class="text-primary">Select Your Courses</h2>
+        <p class="text-center">Please select the courses you are interested in:</p>
+        <form method="POST" action="{{ url_for('evaluate_courses') }}">
+            <input type="hidden" name="average_grade" value="{{ average_grade }}">
+            <div class="list-group">
+                {% for course, details in courses.items() %}
+                <div class="list-group-item">
+                    <input type="checkbox" name="selected_courses" value="{{ course }}">
+                    <label>{{ course }}</label>
+                    <p><strong>Required Grade:</strong> {{ details.grade }}</p>
+                </div>
+                {% else %}
+                <div class="list-group-item text-center">
+                    <p>No courses available.</p>
+                </div>
+                {% endfor %}
+            </div>
+            <div class="text-center" style="margin-top: 20px;">
+                <button type="submit" class="btn btn-primary">Evaluate Selected Courses</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

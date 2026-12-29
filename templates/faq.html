@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body { background-image: url('https://emc2.batstate-u.edu.ph/procurement/public/dashgum_template/img/bsu-entrance.jpg'); display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { width: 75%; background-color: #f8f9fa; padding: 20px; border-radius: 8px; box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); height: 100vh; overflow-y: auto; }
+        h2 { text-align: center; color: #007bff; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>FAQ</h2>
+        <p class="text-center">Frequently Asked Questions:</p>
+        <ul class="list-group">
+            <li class="list-group-item"><strong>Q:</strong> What is the objective of this site? <br><strong>A:</strong> This website enables students to explore various courses and assess their qualifications based on their average grades and goals.</li>
+            <li class="list-group-item"><strong>Q:</strong> How can I find out what courses are available? <br><strong>A:</strong> Go to the Course Selection area to see a list of courses, their descriptions, and the required grades.</li>
+            <li class="list-group-item"><strong>Q:</strong> Who should I contact if I'm experiencing technical issues or questions? <br><strong>A:</strong> You can contact us via email at crispoji143@g.batstate-u.edu.ph or by phone at +63 (123) 456-7890 during office hours.</li>
+            <li class="list-group-item"><strong>Q:</strong> How can I determine if I am qualified for a course? <br><strong>A:</strong> Enter your average grade during course evaluation, and the system will show your courses for which you are eligible.</li>
+            <li class="list-group-item"><strong>Q:</strong> What is the minimum grade required to qualify? <br><strong>A:</strong> Each course has a certain grade requirement. For example, Aerospace Engineering demands a minimum grade of 85.</li>
+            <li class="list-group-item"><strong>Q:</strong> Is my personal information secure on this site? <br><strong>A:</strong> Yes, the website employs basic security measures to protect your information.</li>
+            <li class="list-group-item"><strong>Q:</strong> What other functions does the website provide besides course selection? <br><strong>A:</strong> The website has announcements, an administration part that introduces the team, FAQs, contact information, and more.</li>
+            <li class="list-group-item"><strong>Q:</strong> How can we find out more about the careers that each course offers? <br><strong>A:</strong> Each course provides an overview that outlines its focus. This information can be found in the Course Information section.</li>
+            <li class="list-group-item"><strong>Q:</strong> Where can I discover the university's vision, mission, and hymn? <br><strong>A:</strong> The About University page includes the university's Vision, Mission, Core Values, Hymn and information about the university.</li>
+            <li class="list-group-item"><strong>Q:</strong> How many courses may I choose to evaluate my qualifications? <br><strong>A:</strong> During the evaluation process, you can select a maximum of 3 courses to determine which ones best match your qualifications.</li>
+        </ul>
+        <div class="text-center" style="margin-top: 20px;">
+            <a href="{{ url_for('home') }}" class="btn btn-secondary">Return to Home Page</a>
+        </div>
+    </div>
+</body>
+</html>

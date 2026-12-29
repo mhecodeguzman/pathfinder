@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Information</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body { background-color: #f8f9fa; }
+        .container { margin-top: 30px; }
+        h2 { text-align: center; }
+        .overview { font-style: italic; }
+        .course-name { color: black; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2 class="text-primary">Course Information</h2>
+        <p class="text-center">Below is an overview of the courses available:</p>
+        <ul class="list-group">
+            {% for course, info in courses.items() %}
+            <li class="list-group-item">
+                <strong class="course-name">{{ course }}</strong>
+                <p class="overview">{{ info['overview'] }}</p>
+            </li>
+            {% endfor %}
+        </ul>
+        <div class="text-center" style="margin-top: 20px;">
+            <a href="{{ url_for('home') }}" class="btn btn-secondary">Return to Home Page</a>
+        </div>
+    </div>
+</body>
+</html>
